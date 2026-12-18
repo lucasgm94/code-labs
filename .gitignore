@@ -1,0 +1,51 @@
+﻿# ==========================================
+# Python & Jupyter
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# ==========================================
+# SQL & PL/SQL (dumps, traces, logs, exports)
+# ==========================================
+*.dmp
+*.dpump
+*.log
+*.trc
+*.trm
+*.bak
+*.sqlite
+*.sqlite3
+*.db
+wallet/
+tnsnames_local.ora
+sqlnet_local.ora
+
+# ==========================================
+# Virtual environments, secrets & IDEs
+# ==========================================
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+
+# ==========================================
+# OS & Windows / OneDrive artifacts
+# ==========================================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
