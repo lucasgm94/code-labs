@@ -1,6 +1,6 @@
 # 🎣 Phishing URL Heuristic Analyzer
 
-A Python cybersecurity lab that evaluates URLs using rule-based heuristics (`re` and `urllib.parse`) to calculate a risk score (0–100), classify potential phishing indicators, and visualize the risk distribution across a synthetic dataset of 100 URLs.
+A Python cybersecurity lab that evaluates URLs using rule-based heuristics (`re` and `urllib.parse`) to calculate a risk score (0–100), classify potential phishing indicators, and visualize risk distribution across a synthetic dataset of 100 URLs.
 
 ## 📁 Project Structure
 
@@ -10,7 +10,9 @@ A Python cybersecurity lab that evaluates URLs using rule-based heuristics (`re`
 ├── generate_test_urls.py            # Synthetic URL generator (100 labeled cases)
 ├── sample_urls.csv                  # Generated dataset (id, category_hint, url)
 ├── requirements.txt                 # Project dependencies
-├── screenshots/                     # Output charts and notebook captures
+├── screenshots/
+│   ├── 01-risk-summary.png          # Risk summary and evaluation output capture
+│   └── 02-risk-distribution-chart.png # Risk distribution bar chart (n = 100)
 └── README.md
 ```
 
@@ -40,6 +42,12 @@ Running the default balanced profile (`seed=42`) produced the following distribu
 - 🟢 **LOW RISK:** 46 URLs
 - 🟠 **MEDIUM RISK:** 28 URLs
 - 🔴 **HIGH RISK:** 26 URLs
+
+### 🧾 Summary Output
+![Risk Summary Output](screenshots/01-risk-summary.png)
+
+### 📈 Risk Distribution Chart
+![Risk Distribution Chart](screenshots/02-risk-distribution-chart.png)
 
 ## ▶️ How to Run
 
